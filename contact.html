@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Aditya Biswas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="brand-title" href="index.html">Aditya Biswas</a>
+        <p class="brand-subtitle">Student • Future Cybersecurity Professional</p>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="page-title">Contact Me</h1>
+    <p class="page-lead">
+      This form is for the assignment. Cloudflare Pages doesn’t support PHP, so it won’t send emails,
+      but it shows good form design and validation.
+    </p>
+
+    <section class="card">
+      <form class="form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" required minlength="2" placeholder="Enter your name" />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="name@example.com" />
+        </div>
+
+        <div class="form-row">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required>
+            <option value="" selected disabled>Choose one</option>
+            <option value="job">Job / Internship</option>
+            <option value="project">Project Collaboration</option>
+            <option value="general">General Message</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required minlength="10"
+            placeholder="Write your message..."></textarea>
+        </div>
+
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="small-note">Tip: You can mention HTML validation in your report (required, minlength, email type).</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-text">© 2026 Aditya Biswas • Portfolio</p>
+
+      <div class="social">
+        <a class="social-link" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="social-link" href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a class="social-link" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a class="social-link" href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
